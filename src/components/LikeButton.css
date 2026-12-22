@@ -1,0 +1,41 @@
+.like-container {
+  text-align: center;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 350px;
+  background: #f5f5f7;
+  border-radius: 12px;
+}
+
+.like-container h2 {
+  color: #1d1d1f;
+  margin-bottom: 20px;
+}
+
+.like-btn {
+  background-color: #0071e3;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.unlike-btn {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.like-btn:hover {
+  background-color: #005bb5;
+}
+
+.unlike-btn:hover {
+  background-color: #c62828;
+}

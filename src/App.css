@@ -1,0 +1,858 @@
+/* General Styling */
+body {
+	font-family: 'Montserrat', sans-serif;
+}
+
+a {
+	color: #06c;
+}
+
+img {
+	max-width: 100%;
+}
+
+.white {
+	color: #fff;
+}
+
+.black {
+	color: #1d1d1f;
+}
+
+.grey {
+	color: #86868b;
+}
+
+.top-50 {
+	margin-top: 50px;
+}
+
+/* Header Style */
+.nav-wrapper {
+	background: rgba(0, 0, 0, 0.8);
+	font-size: 0.85em;
+	font-weight: 200;
+}
+
+.nav-wrapper ul li a {
+	color: #fff;
+}
+
+.navbar-toggler {
+	color: #fff;
+}
+
+.nav-item {
+	text-align: left !important;
+	padding: 4px 0;
+	border-bottom: 1px solid #4b4b4b;
+}
+
+/* Footer Styling */
+.footer-wrapper {
+	background-color: #f5f5f7;
+	color: #86868b;
+	font-size: 0.7em;
+}
+
+.footer-wrapper ul {
+	list-style: none;
+	padding-bottom: 10px;
+	padding-inline-start: 0;
+}
+
+.footer-wrapper ul a {
+	color: #515154;
+}
+
+.my-apple-wrapper {
+	padding-bottom: 15px;
+	margin-top: 10px;
+}
+
+.copyright {
+	margin-top: 15px;
+}
+
+.footer-country {
+	margin-top: 8px;
+}
+
+.flag-wrapper {
+	display: inline-block;
+	vertical-align: middle;
+	padding-right: 5px;
+}
+
+.footer-country-name {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.footer-links-terms ul {
+	display: flex;
+}
+
+.footer-links-terms ul li {
+	padding: 0 10px;
+	border-right: 1px solid #d2d2d7;
+}
+
+.footer-links-terms ul li:first-child {
+	padding-left: 0;
+}
+
+.footer-links-terms ul li:last-child {
+	border-right: 0;
+}
+
+.footer-links-wrapper h3 {
+	font-size: 12px;
+	font-weight: 600;
+	color: #1d1d1f;
+}
+
+.footer-wrapper ul li {
+	padding: 4px 0;
+}
+
+.upper-text-container {
+	border-bottom: 1px solid #d2d2d7;
+	padding: 17px 0 10px;
+	margin-bottom: 20px;
+}
+
+.upper-text-container a {
+	color: #515154;
+}
+
+/* Sixth Section */
+.sixth-heghlight-wrapper .left-side-wrapper .left-side-container {
+	background-image: url("/images/home/spyder.jpg");
+	background-color: #000;
+	background-position: bottom;
+	padding-top: 35px;
+	margin: 0 0 10px;
+	background-size: cover;
+}
+
+.sixth-heghlight-wrapper .right-side-wrapper .right-side-container {
+	background-image: url("/images/home/apple-card-monthly.jpg");
+	background-color: #fbfbfd;
+	background-position: bottom;
+	padding-top: 35px;
+	margin: 0 0 10px;
+	background-size: auto;
+}
+
+.left-side-container,
+.right-side-container {
+	min-height: 515px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+}
+
+.left-side-wrapper,
+.right-side-wrapper {
+	padding-right: 0;
+	padding-left: 0;
+}
+
+.sixth-heghlight-wrapper .links-wrapper {
+	max-width: 300px;
+	margin: 0 auto;
+}
+
+.links-wrapper ul {
+	list-style: none;
+}
+
+.product-title {
+	font-weight: 700;
+	font-size: 56px;
+}
+
+.brief-description {
+	font-size: 2em;
+}
+
+.sixth-heghlight-wrapper .description-wraper {
+	max-width: 250px;
+	margin: 7px auto;
+}
+
+.description-wraper.white {
+	color: white;
+}
+
+.links-wrapper {
+	padding: 15px 0;
+}
+
+.links-wrapper ul li {
+	display: inline-block;
+	padding-right: 20px;
+}
+
+.links-wrapper ul li a {
+	color: #06c;
+	text-decoration: none;
+	font-size: 21px;
+}
+
+.links-wrapper ul li a:hover {
+	color: #000;
+}
+
+.links-wrapper ul li a:after {
+	font-family: "FontAwesome";
+	font-weight: 900;
+	content: "\f105";
+	padding-left: 10px;
+}
+
+.title-wraper {
+	font-weight: 600;
+	font-size: 30px;
+	line-height: 1.15em;
+	letter-spacing: -0.04em;
+}
+
+.title-wraper.bold {
+	font-weight: 600;
+	font-size: 32px;
+	line-height: 1.15em;
+	letter-spacing: -0.04em;
+}
+
+.right-side-wrapper .title-wraper {
+	max-width: 280px;
+	margin: 0 auto;
+}
+
+.description-wrapper {
+	font-size: 26px;
+	padding: 10px 0;
+}
+
+/* Fifth Section */
+.fifth-heghlight-wrapper .left-side-wrapper .left-side-container {
+	background-image: url("/images/home/actors.jpg");
+	background-color: #000;
+	padding-top: 35px;
+	margin: 0 0 10px;
+	background-size: cover;
+}
+
+.fifth-heghlight-wrapper .right-side-wrapper .right-side-container {
+	background-image: url("/images/home/watch.jpg");
+	background-color: #fbfbfd;
+	background-position: bottom;
+	padding-top: 35px;
+	margin: 0 0 10px;
+	background-size: auto;
+}
+
+.fifth-heghlight-wrapper .description-wraper {
+	max-width: 450px;
+	margin: 7px auto;
+}
+
+.watch-more-wrapper a {
+	text-decoration: none;
+	font-size: 0.85em;
+	color: #fff;
+}
+
+.watch-more-wrapper a:after {
+	font-family: "FontAwesome";
+	font-weight: 900;
+	content: "\f144";
+	padding-left: 15px;
+}
+
+.tvshow-logo-wraper {
+	padding: 340px 0 0;
+}
+
+/* Fourth Section */
+.fourth-heghlight-wrapper .left-side-wrapper .left-side-container {
+	background-image: url("/images/home/iphone11-colored.jpg");
+	background-color: #000;
+	padding-top: 35px;
+	margin: 0 0 10px;
+	background-size: cover;
+}
+
+.fourth-heghlight-wrapper .right-side-wrapper .right-side-container {
+	background-image: url("/images/home/apple-blue-logo.jpg");
+	background-color: #165ca9;
+	background-position: bottom;
+	padding-top: 35px;
+	margin: 0 0 10px;
+	background-size: auto;
+}
+
+.links-wrapper.white li a {
+	color: #fff;
+}
+
+.fourth-heghlight-wrapper .right-side-wrapper .title-wraper {
+	max-width: 380px;
+}
+
+/* Third Section */
+.third-hightlight-wrapper {
+	background-image: url("/images/home/iphone11-pro-bg.jpg");
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	padding: 65px 20px;
+	color: #fff;
+}
+
+/* Second Section */
+.second-hightlight-wrapper {
+	background-image: url("/images/home/macbookair-new-sm.jpg");
+	height: 580px;
+	background-position: bottom;
+	background-repeat: no-repeat;
+	background-size: initial;
+	background-color: #fbfbfd;
+	text-align: center;
+	padding: 65px 20px;
+	color: #fff;
+	margin-bottom: 10px;
+}
+
+/* First Section */
+.first-hightlight-wrapper {
+	background-image: url("/images/home/ipodPronew-sm.jpg");
+	height: 580px;
+	background-position: bottom;
+	background-repeat: no-repeat;
+	background-size: initial;
+	background-color: #fbfbfd;
+	text-align: center;
+	padding: 65px 20px;
+	color: #fff;
+	margin-bottom: 10px;
+}
+
+.ipod-caption {
+	color: #86868b;
+	font-size: 12px;
+	line-height: 1.33337;
+	font-weight: 400;
+	letter-spacing: -0.01em;
+	padding-top: 310px;
+}
+
+/* Alert Section */
+.alert-section {
+	text-align: center;
+	padding: 20px;
+}
+
+.alert-title {
+	font-weight: 600;
+	color: #1d1d1f;
+	padding: 10px;
+}
+
+.alert-text {
+	max-width: 90%;
+	margin: 0 auto;
+}
+
+/* Media Query */
+
+/* Footer */
+@media (max-width: 768px) {
+	.footer-links-wrapper ul {
+		display: none;
+	}
+
+	.footer-links-wrapper h3 {
+		padding: 10px 0;
+		border-bottom: 1px solid #ccc;
+	}
+
+	.footer-links-wrapper h3:after {
+		font-family: "FontAwesome";
+		content: "\f067";
+		padding-left: 10px;
+		position: absolute;
+		right: 25px;
+	}
+}
+
+@media (min-width: 768px) {
+
+	/* Navbar */
+	.nav-item {
+		text-align: center !important;
+		padding: 0;
+		border-bottom: 0;
+	}
+
+	/* Footer */
+	.my-apple-wrapper {
+		border-bottom: 1px solid #d2d2d7;
+	}
+
+	/* Sixth Section */
+	.sixth-heghlight-wrapper .left-side-wrapper .left-side-container {
+		margin: 5px 5px 10px 10px;
+	}
+
+	.sixth-heghlight-wrapper .right-side-wrapper .right-side-container {
+		margin: 5px 10px 10px 5px;
+	}
+
+	.sixth-heghlight-wrapper .links-wrapper {
+		max-width: 500px;
+	}
+
+	/* Fifth Section */
+	.fifth-heghlight-wrapper .left-side-wrapper .left-side-container {
+		margin: 5px 5px 5px 10px;
+	}
+
+	.fifth-heghlight-wrapper .right-side-wrapper .right-side-container {
+		margin: 5px 10px 5px 5px;
+	}
+
+	/* Fourth Section */
+	.fourth-heghlight-wrapper .left-side-wrapper .left-side-container {
+		margin: 10px 5px 5px 10px;
+	}
+
+	.fourth-heghlight-wrapper .right-side-wrapper .right-side-container {
+		margin: 10px 10px 5px 5px;
+	}
+
+	.title-wraper.bold {
+		font-size: 56px;
+	}
+
+	/* Second Section */
+	.second-hightlight-wrapper {
+		min-height: 692px;
+		background-image: url("/images/home/macbookair-new.jpg");
+	}
+
+	.new-alert {
+		color: #BF4801;
+		font-size: 18px;
+	}
+
+	/* First Section */
+	.first-hightlight-wrapper {
+		background-image: url("/images/home/ipodPronew.jpg");
+		min-height: 692px;
+	}
+
+	.ipod-caption {
+		padding-top: 415px;
+	}
+
+	/* Alert Section */
+	.alert-text {
+		max-width: 85%;
+		margin: 0 auto;
+	}
+}
+
+@media (min-width: 992px) {
+	.copyright {
+		margin-top: 10px;
+	}
+
+	.footer-country {
+		margin-top: 10px;
+	}
+
+	.footer-links-terms {
+		margin-top: 10px;
+	}
+}
+/* Improved Footer */
+
+.footer-wrapper {
+	background-color: #f5f5f7;
+	color: #6e6e73;
+	padding: 20px 0;
+	font-size: 12px;
+}
+
+.footer-wrapper p {
+	margin-bottom: 8px;
+}
+
+.footer-links-wrapper {
+	padding-top: 20px;
+}
+
+.footer-links-wrapper h3 {
+	font-size: 12px;
+	font-weight: 600;
+	color: #1d1d1f;
+	margin-bottom: 10px;
+}
+
+.footer-links-wrapper ul {
+	list-style: none;
+	padding: 0;
+	margin-bottom: 20px;
+}
+
+.footer-links-wrapper ul li {
+	padding: 5px 0;
+}
+
+.footer-links-wrapper ul li a {
+	color: #6e6e73;
+	text-decoration: none;
+}
+
+.footer-links-wrapper ul li a:hover {
+	text-decoration: underline;
+}
+
+.my-apple-wrapper {
+	border-bottom: 1px solid #d2d2d7;
+	padding: 20px 0;
+}
+
+.footer-bottom {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	padding: 15px 0;
+}
+
+.footer-links-terms ul {
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.footer-links-terms ul li {
+	padding: 0 10px;
+	border-right: 1px solid #d2d2d7;
+}
+
+.footer-links-terms ul li:first-child {
+	padding-left: 0;
+}
+
+.footer-links-terms ul li:last-child {
+	border-right: none;
+}
+
+.footer-links-terms a {
+	color: #515154;
+	text-decoration: none;
+}
+
+.footer-country {
+	margin-left: auto;
+}
+
+@media (max-width: 767px) {
+	.footer-links-wrapper h3 {
+		border-bottom: 1px solid #d2d2d7;
+		padding: 12px 0;
+	}
+
+	.footer-country {
+		margin-left: 0;
+	}
+
+	.footer-bottom {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+/* Footer Readability Improvements */
+
+.footer-wrapper {
+	width: 100%;
+	padding: 35px 0 25px;
+	font-size: 14px;
+	line-height: 1.6;
+	font-weight: 400;
+}
+
+.footer-wrapper .container {
+	max-width: 1200px;
+}
+
+.upper-text-container {
+	font-size: 13px;
+	line-height: 1.7;
+	padding: 20px 0;
+}
+
+.footer-links-wrapper {
+	padding-top: 30px;
+}
+
+.footer-links-wrapper h3 {
+	font-size: 14px;
+	font-weight: 700;
+	margin-bottom: 14px;
+	color: #1d1d1f;
+}
+
+.footer-links-wrapper ul li {
+	padding: 6px 0;
+}
+
+.footer-links-wrapper ul li a {
+	font-size: 13px;
+	font-weight: 400;
+	line-height: 1.6;
+}
+
+.footer-links-wrapper>div {
+	margin-bottom: 20px;
+}
+
+.my-apple-wrapper {
+	font-size: 13px;
+	line-height: 1.7;
+	padding: 25px 0;
+}
+
+.footer-bottom {
+	padding: 20px 0;
+	gap: 15px;
+}
+
+.copyright,
+.footer-links-terms,
+.footer-country {
+	font-size: 13px;
+	line-height: 1.6;
+}
+
+.footer-links-terms ul li {
+	padding: 0 12px;
+}
+
+@media (max-width: 767px) {
+	.footer-wrapper {
+		padding: 25px 15px;
+	}
+
+	.footer-links-wrapper h3 {
+		font-size: 15px;
+	}
+
+	.footer-links-wrapper ul li a {
+		font-size: 14px;
+	}
+}
+/* Final Footer Text Improvements */
+
+.footer-wrapper {
+	font-size: 16px;
+	color: #424245;
+	line-height: 1.8;
+	padding: 40px 0;
+}
+
+.footer-wrapper .container {
+	max-width: 1250px;
+}
+
+.upper-text-container {
+	font-size: 14px;
+	line-height: 1.8;
+	color: #515154;
+}
+
+.footer-links-wrapper {
+	padding-top: 35px;
+}
+
+.footer-links-wrapper h3 {
+	font-size: 16px;
+	font-weight: 700;
+	color: #1d1d1f;
+	margin-bottom: 15px;
+}
+
+.footer-links-wrapper ul li {
+	padding: 7px 0;
+}
+
+.footer-links-wrapper ul li a {
+	font-size: 15px;
+	font-weight: 500;
+	color: #424245;
+	line-height: 1.7;
+}
+
+.my-apple-wrapper {
+	font-size: 15px;
+	color: #424245;
+	padding: 25px 0;
+}
+
+.footer-bottom {
+	font-size: 14px;
+	font-weight: 500;
+	gap: 18px;
+}
+
+.footer-links-terms ul li a {
+	font-size: 14px;
+	color: #424245;
+}
+
+.footer-country {
+	font-size: 14px;
+	font-weight: 600;
+}
+.mobile-menu-button {
+	display: none;
+}
+
+@media (max-width: 767px) {
+	.mobile-menu-button {
+		display: block !important;
+		margin-left: auto;
+		background: transparent;
+		border: none;
+		color: #f5f5f7;
+		font-size: 27px;
+		cursor: pointer;
+	}
+
+	.mobile-nav-menu {
+		display: none !important;
+		width: 100%;
+	}
+
+	.mobile-nav-menu.mobile-nav-open {
+		display: block !important;
+	}
+
+	.mobile-nav-menu .navbar-nav {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.mobile-nav-menu .nav-link {
+		padding: 12px 0;
+	}
+}
+
+@media (min-width: 768px) {
+	.mobile-menu-button {
+		display: none !important;
+	}
+
+	.mobile-nav-menu {
+		display: flex !important;
+	}
+}
+.footer-section-toggle {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0;
+	margin-bottom: 15px;
+	border: none;
+	background: transparent;
+	color: #1d1d1f;
+	font-family: inherit;
+	font-size: 16px;
+	font-weight: 700;
+	text-align: left;
+}
+
+.footer-plus {
+	display: none;
+}
+
+.footer-section-links {
+	display: block;
+}
+
+@media (max-width: 767px) {
+	.footer-column {
+		border-bottom: 1px solid #d2d2d7;
+		padding: 12px 0;
+	}
+
+	.footer-section-toggle {
+		margin: 0;
+		font-size: 15px;
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	.footer-plus {
+		display: block;
+		font-size: 22px;
+		font-weight: 400;
+	}
+
+	.footer-section-links {
+		display: none;
+		padding-top: 12px;
+	}
+
+	.footer-section-links.footer-section-open {
+		display: block;
+	}
+
+	.footer-section-links li {
+		padding: 7px 0;
+	}
+}
+
+@media (min-width: 768px) {
+	.footer-section-toggle {
+		cursor: default;
+	}
+
+	.footer-section-links {
+		display: block !important;
+	}
+}
+@media (max-width: 767px) {
+	.footer-column {
+		padding: 16px 12px;
+	}
+
+	.footer-section-toggle {
+		padding: 5px 4px;
+		margin: 0;
+	}
+
+	.footer-section-links {
+		padding: 12px 4px 8px;
+	}
+
+	.footer-section-links li {
+		padding: 9px 0;
+	}
+
+	.footer-wrapper .container {
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+}
